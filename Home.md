@@ -10,8 +10,8 @@
 
 ## 협업
 > 다음과 같은 규칙과 디자인에 따라 협업을 진행하였습니다.
-- [Convention](./Convention.md)
-- [Github Flow](./GithubFlow.md)
+- [Convention](https://github.com/JNU-econovation/collusic-view/wiki/Convention)
+- [Github Flow](https://github.com/JNU-econovation/collusic-view/wiki/Github-Flow)
 - ERD
 - API Documentation
 - Design
