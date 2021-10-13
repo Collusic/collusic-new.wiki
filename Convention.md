@@ -1,4 +1,4 @@
-# 🤓 Name Convention
+## 🤓 Name Convention
 **파일명**
 - 파일명은 기본적으로 `camelCase`를 사용한다.
 - 컴포넌트(react)는 `cammelCase` 구조를 따른다.
@@ -16,7 +16,7 @@ ex) root/index.js => ?
 **함수명**
 - 함수명은 기본적으로 `cammelCase`를 사용한다.
 
-# 😊 Code Convention
+## 😊 Code Convention
 - else 예약어 사용을 최대한 자제한다.
 - 컴포넌트 렌더링의 경우 삼항연산자 사용을 권장한다.
 - 하나의 함수는 하나의 역할만을 한다.
@@ -28,6 +28,6 @@ ex) root/index.js => ?
 
 참고 : [객체지향 생활 체조 규칙 1, 2, 3, 5, 6, 9번](https://developerfarm.wordpress.com/2012/02/03/object_calisthenics_summary/)
 
-# 🧐 Issue Convention
+## 🧐 Issue Convention
 - 수정이 필요한 Issue는 Icebox에 보관한다.
 - 수정이 끝난 Issue는 client, server 분야에 따라 Frontend Backlog, Backend Backlog에 각각 보관한다.
