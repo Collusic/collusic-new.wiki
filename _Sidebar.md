@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/JNU-econovation/collusic-view/wiki">Wiki</a></h1>
+<h1><a href="https://github.com/JNU-econovation/collusic-view/wiki">Home</a></h1>
 <h1> 🎨 Agile Process </h1>
   <details>
     <summary> 📋 Metting Log </summary>
