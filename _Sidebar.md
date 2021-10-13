@@ -1,8 +1,9 @@
 <h1><a href="https://github.com/JNU-econovation/collusic-view/wiki">Wiki</a></h1>
 <h1> 🎨 Agile Process </h1>
   <details>
-    <summary> 📋  Metting Log </summary>
+    <summary> 📋 Metting Log </summary>
     <ul>
+      <li><a href="https://github.com/JNU-econovation/collusic-view/wiki/211013-회의록">211013 회의록</a></li>
     </ul>
   </details>
   <details>
