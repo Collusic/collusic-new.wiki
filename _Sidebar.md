@@ -1,0 +1,17 @@
+<h1><a href="https://github.com/JNU-econovation/collusic-view/wiki">Wiki</a></h1>
+<h1> 🎨 Agile Process </h1>
+  <details>
+    <summary> 📋 Metting Log </summary>
+    <ul>
+    </ul>
+  </details>
+  <details>
+    <summary> 💡 Discussion </summary>
+    <ul>
+    </ul>
+  </details>
+<h1> 📚 Ground Rule </h1>
+  <ul>
+    <li><a href="https://github.com/JNU-econovation/collusic-view/wiki/Convention>Convention</a></li>
+    <li><a href="https://github.com/JNU-econovation/collusic-view/wiki/Github-Flow>Git Flow</a></li>
+  </ul>
