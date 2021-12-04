@@ -6,6 +6,7 @@
       <li><a href="https://github.com/JNU-econovation/collusic-view/wiki/211013-회의록">211013 회의록</a></li>
       <li><a href="https://github.com/JNU-econovation/collusic-view/wiki/211103-회의록">211103 회의록</a></li>
       <li><a href="https://github.com/JNU-econovation/collusic-view/wiki/211110-회의록">211110 회의록</a></li>
+      <li><a href="https://github.com/JNU-econovation/collusic-view/wiki/211204-회의록">211104 회의록</a></li>
     </ul>
   </details>
   <details>
