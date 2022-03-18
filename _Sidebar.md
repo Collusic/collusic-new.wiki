@@ -14,6 +14,8 @@
       <li><a href="https://github.com/JNU-econovation/collusic-view/wiki/220215-회의록">220215 회의록</a>
       </li><li><a href="https://github.com/JNU-econovation/collusic-view/wiki/220303-회의록">220303 회의록</a></li>
       </li><li><a href="https://github.com/JNU-econovation/collusic-view/wiki/220310-회의록">220310 회의록</a></li>
+      </li><li><a href="https://github.com/JNU-econovation/collusic-view/wiki/220317-회의록">220317 회의록</a></li>
+
 
       
   </details>
