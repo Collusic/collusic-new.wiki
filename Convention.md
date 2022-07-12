@@ -67,3 +67,27 @@ ex) root/index.js => ?
 ## 🧐 Issue
 - 수정이 필요한 Issue는 Icebox에 보관한다.
 - 수정이 끝난 Issue는 client, server 분야에 따라 Frontend Backlog, Backend Backlog에 각각 보관한다.
+
+## 🖥 FE
+### Scss
+> css 기술 순서는 Mozilla에서 제공한 기술 순서를 따른다.
+- display
+- list-style
+- position
+- float
+- clear
+- width / height
+- padding / margin
+- border / background
+- color / font
+- text-decoration
+- text-align / vertical-align
+- white-space
+- other text
+- content
+
+### 속성 단위
+- Scss 속성 단위는 px 사용을 지양한다.
+
+### 리액트 컴포넌트
+- 리액트 컴포넌트는 React.FC를 사용하지 않고, arrow function으로 생성한다.
